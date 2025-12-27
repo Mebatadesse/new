@@ -1,0 +1,199 @@
+.f01-wrapper, .f01-wrapper * {
+  box-sizing: border-box !important;
+}
+
+.f01-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  background-color: white;
+  padding: 20px 0;
+}
+
+/* Gap between header and Part 1 */
+.f01-ghost-body {
+  width: 1200px;
+  margin-top: 40px; /* This creates the gap below the header */
+  background: transparent; /* Makes the container itself invisible */
+}
+
+/* Part 1 Header */
+.f01-section-header {
+  padding: 12px 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Checklist Styling */
+.f01-checkbox-group {
+  display: flex;
+  gap: 50px;
+  margin: 25px 0;
+}
+
+.f01-real-checkbox {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 80px;
+  height: 35px;
+  border: 2px solid black;
+  margin-left: 10px;
+  cursor: pointer;
+  background: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.f01-real-checkbox:checked::before {
+  content: "âœ“";
+  font-size: 24px;
+  color: black;
+}
+
+/* Table Management */
+.f01-change-table, .f01-main-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 0;
+}
+
+.f01-change-table td, .f01-main-table td {
+  border: 1px solid black; /* Internal lines stay for structure */
+  padding: 12px;
+}
+
+.f01-num-label, .f01-side-label {
+  width: 300px;
+  font-weight: bold;
+}
+
+/* INVISIBLE INPUTS: No borders, no background, no outline */
+.f01-invisible-input, 
+.f01-invisible-textarea {
+  width: 100%;
+  border: none !important;
+  background: transparent !important;
+  outline: none !important;
+  font-family: inherit;
+  font-size: 16px;
+  padding: 0;
+  margin: 0;
+  box-shadow: none !important;
+}
+
+.f01-invisible-textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Signature block lines */
+.f01-signature-grid {
+  display: flex;
+  width: 100%;
+}
+
+.f01-sig-box {
+  flex: 1;
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.f01-footer-outside {
+  width: 1200px;
+  text-align: center;
+  margin-top: 40px;
+}
+/* Validation Styles */
+.f01-validation-summary {
+background-color: #f8d7da;
+color: #721c24;
+border: 1px solid #f5c6cb;
+border-radius: 4px;
+padding: 10px 15px;
+margin: 10px 20px;
+}
+
+.f01-validation-summary ul {
+margin: 5px 0 0 0;
+padding-left: 20px;
+}
+
+.f01-validation-summary li {
+margin-bottom: 3px;
+}
+
+.f01-input-wrapper {
+position: relative;
+width: 100%;
+}
+
+.f01-error-message {
+color: #dc3545;
+font-size: 12px;
+margin-top: 3px;
+font-style: italic;
+}
+
+.f01-invisible-input.error,
+.f01-invisible-textarea.error {
+border: 1px solid #dc3545 !important;
+background-color: #fff5f5 !important;
+}
+
+/* Validation status */
+.f01-validation-status {
+text-align: center;
+padding: 8px;
+margin: 10px 0;
+font-size: 14px;
+font-weight: bold;
+}
+
+.f01-error-status {
+color: #dc3545;
+}
+
+.f01-valid-status {
+color: #28a745;
+}
+
+/* Additional action buttons */
+.f01-clear-btn {
+padding: 8px 16px;
+border: 1px solid #ffc107;
+background: #fff3cd;
+color: #856404;
+border-radius: 4px;
+cursor: pointer;
+font-size: 14px;
+}
+
+.f01-clear-btn:hover {
+background: #ffeaa7;
+}
+
+.f01-clear-btn:disabled {
+opacity: 0.5;
+cursor: not-allowed;
+}
+
+/* Improve spacing for validation */
+.f01-input-cell {
+position: relative;
+padding-bottom: 20px;
+}
+
+.f01-sig-box {
+position: relative;
+padding-bottom: 20px;
+}
+
+/* Character count for textarea */
+.f01-char-count {
+font-size: 11px;
+color: #6c757d;
+text-align: right;
+margin-top: 2px;
+}

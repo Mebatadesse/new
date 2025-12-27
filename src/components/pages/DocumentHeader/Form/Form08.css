@@ -1,0 +1,136 @@
+/* Container Layout */
+.f08-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: white;
+    padding: 20px 0;
+}
+
+/* Bordered content box matching Header width */
+.f08-bordered-container {
+    width: 1200px;
+    margin-top: 50px;
+    border: 2px solid black;
+    padding: 60px 80px;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+/* Title Styling */
+.f08-title-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.f08-amh-title { font-size: 52px; margin: 0; font-weight: bold; }
+.f08-eng-title { font-size: 38px; margin: 0; font-style: italic; font-weight: normal; }
+
+/* Warning Block */
+.f08-warning-text {
+    text-align: center;
+    font-weight: bold;
+    font-size: 19px;
+    margin: 40px 0;
+    line-height: 1.8;
+}
+
+/* DOTS UNDERLINE EFFECT (Single Line) */
+.f08-dot-input {
+    flex: 1;
+    border: none !important;
+    outline: none !important;
+    font-size: 18px;
+    padding: 0 5px;
+    background-color: transparent !important;
+    background-image: radial-gradient(circle, black 1.2px, transparent 1.2px);
+    background-position: bottom;
+    background-size: 8px 2px;
+    background-repeat: repeat-x;
+}
+
+/* MULTI-LINE DOTS FOR REASONS */
+.f08-dot-textarea {
+    width: 100%;
+    height: 160px; /* 4 lines of dots */
+    border: none !important;
+    outline: none !important;
+    resize: none;
+    font-size: 18px;
+    line-height: 40px; /* Distance between text lines */
+    background-color: transparent !important;
+    background-image: radial-gradient(circle, black 1.2px, transparent 1.2px);
+    background-size: 8px 40px; /* 8px horizontal gap | 40px vertical gap */
+    background-position: 0 36px; /* Positions dots under the text */
+    background-repeat: repeat;
+    font-family: inherit;
+}
+
+/* Specific Layout Components */
+.f08-file-no-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.f08-w-300 { width: 400px; text-align: center; }
+
+.f08-field-inline {
+    display: flex;
+    align-items: baseline;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.f08-label-bold { font-weight: bold; display: block; margin-bottom: 10px; }
+
+/* Signature Area */
+.f08-signature-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    gap: 80px;
+}
+
+.f08-sig-item {
+    flex: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+}
+
+.f08-solid-input {
+    flex: 1;
+    border: none !important;
+    border-bottom: 2px solid black !important;
+    outline: none;
+    font-size: 18px;
+    background: transparent;
+}
+
+/* Footer Section Locked to 1200px */
+.f08-footer-fixed {
+    width: 1200px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.f08-footer-line {
+    width: 100%;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 20px;
+}
+
+.f08-footer-notes {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.f08-amh-note { font-weight: bold; font-size: 18px; }
+.f08-eng-note { font-size: 14px; color: #333; }

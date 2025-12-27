@@ -1,0 +1,212 @@
+/* Container resets to prevent global spillover */
+.f02-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: white;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+/* Force header and body alignment */
+.f02-wrapper .document-header {
+    width: 1200px !important;
+}
+
+.f02-ghost-body {
+    width: 1200px;
+    margin-top: 50px;
+    background: transparent;
+    border: none;
+}
+
+.f02-section-header {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.f02-intro-text {
+    font-size: 17px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Inputs that should look like plain text lines */
+.f02-inline-line-input {
+    border: none;
+    border-bottom: 1px solid black;
+    background: transparent;
+    outline: none;
+    padding: 0 10px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Table styling with internal borders only */
+.f02-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+}
+
+.f02-table th, .f02-table td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+/* Signature block structure */
+.f02-signature-row {
+    display: flex;
+    width: 100%;
+    border: 1px solid black;
+}
+
+.f02-sig-cell {
+    flex: 1;
+    border-right: 1px solid black;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.f02-sig-cell label {
+    font-weight: bold;
+    margin-right: 10px;
+    white-space: nowrap;
+}
+
+/* Invisible input fields */
+.f02-invisible-input {
+    width: 100%;
+    border: none !important;
+    outline: none !important;
+    background: transparent !important;
+    font-size: 16px;
+    font-family: inherit;
+    padding: 4px;
+}
+
+/* --- Footer Lockdown (1200px) --- */
+.f02-footer-container {
+    width: 1200px;
+    margin: 60px auto 20px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Validation Styles */
+.f02-error-alert {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 10px 15px;
+  margin: 10px 20px;
+}
+
+.f02-error-item {
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.f02-field-error {
+  display: block;
+  color: #dc3545;
+  font-size: 12px;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+.f02-inline-line-input.error {
+  border-bottom: 2px solid #dc3545 !important;
+  background-color: #fff5f5 !important;
+}
+
+.f02-invisible-input.error {
+  border: 1px solid #dc3545 !important;
+  background-color: #fff5f5 !important;
+}
+
+/* Table enhancements */
+.f02-table-container {
+  margin: 20px 0;
+  position: relative;
+}
+
+.f02-table {
+  margin-bottom: 10px;
+}
+
+.f02-add-btn {
+  padding: 8px 16px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #495057;
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  transition: all 0.2s;
+}
+
+.f02-add-btn:hover:not(:disabled) {
+  background-color: #e9ecef;
+  border-color: #ced4da;
+}
+
+.f02-add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.f02-remove-btn {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 18px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.f02-remove-btn:hover:not(:disabled) {
+  background-color: #f8d7da;
+}
+
+.f02-remove-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Submit info */
+.f02-submit-info {
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #495057;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+/* Disabled state */
+.f02-invisible-input:disabled,
+.f02-inline-line-input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+

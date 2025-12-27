@@ -1,0 +1,401 @@
+/* Director Dashboard Styles */
+.director-dashboard-container {
+  padding: 15px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  min-height: 100vh;
+}
+
+/* Header Styles */
+.director-header {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(90deg, #CD6F63 0%, #837594 50%, #455688 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.director-header-content h2 {
+  color: white;
+  margin-bottom: 0.3rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.director-role {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.director-dept {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* Card Header */
+.director-card-header {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid rgba(205, 111, 99, 0.2);
+}
+
+.director-card-header h3 {
+  color: #455688;
+  margin-bottom: 0.3rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #CD6F63 0%, #837594 50%, #455688 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.director-card-header p {
+  color: #6c757d;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Director Stats Grid - Compact */
+.director-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.director-stat-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.2rem;
+  text-align: center;
+  border: 1px solid rgba(205, 111, 99, 0.1);
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+}
+
+.director-stat-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #CD6F63 0%, #837594 50%, #455688 100%);
+}
+
+.director-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(205, 111, 99, 0.15);
+  border-color: rgba(205, 111, 99, 0.3);
+}
+
+.director-stat-icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+  opacity: 0.9;
+}
+
+.director-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.3rem 0;
+  background: linear-gradient(90deg, #CD6F63 0%, #837594 50%, #455688 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.director-stat-label {
+  color: #5d6d7e;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Director Summary Section - Compact */
+.director-summary-section {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(205, 111, 99, 0.1);
+}
+
+.director-summary-section h4 {
+  color: #455688;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.director-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.director-summary-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.2rem;
+  border-left: 4px solid;
+  border-left-color: #CD6F63;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.director-summary-card:nth-child(2) {
+  border-left-color: #837594;
+}
+
+.director-summary-card:nth-child(3) {
+  border-left-color: #455688;
+}
+
+.director-summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.director-summary-card h5 {
+  color: #455688;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.director-summary-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+  color: #CD6F63;
+}
+
+.director-summary-card:nth-child(2) .director-summary-value {
+  color: #837594;
+}
+
+.director-summary-card:nth-child(3) .director-summary-value {
+  color: #455688;
+}
+
+.director-summary-card p {
+  color: #6c757d;
+  font-size: 0.8rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Director Notifications - Compact */
+.director-notifications-list {
+  margin-top: 1rem;
+}
+
+.director-notification-item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid rgba(205, 111, 99, 0.1);
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.director-notification-item:hover {
+  background: linear-gradient(90deg, rgba(205, 111, 99, 0.05) 0%, rgba(131, 117, 148, 0.05) 50%, rgba(69, 86, 136, 0.05) 100%);
+  border-color: rgba(205, 111, 99, 0.2);
+}
+
+.director-notification-icon {
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  min-width: 40px;
+  color: #CD6F63;
+}
+
+.director-notification-content {
+  flex: 1;
+}
+
+.director-notification-title {
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 0.3rem;
+  font-size: 1rem;
+}
+
+.director-notification-text {
+  color: #6c757d;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* Director Filter Section - Compact */
+.director-filter-section {
+  margin: 1.2rem 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.director-filter-btn {
+  padding: 0.4rem 1.2rem;
+  background: white;
+  border: 1px solid rgba(205, 111, 99, 0.2);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  color: #455688;
+}
+
+.director-filter-btn:hover {
+  background: linear-gradient(90deg, rgba(205, 111, 99, 0.1) 0%, rgba(131, 117, 148, 0.1) 50%, rgba(69, 86, 136, 0.1) 100%);
+  border-color: #CD6F63;
+}
+
+.director-filter-btn.active {
+  background: linear-gradient(90deg, #CD6F63 0%, #837594 50%, #455688 100%);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 2px 8px rgba(205, 111, 99, 0.3);
+}
+
+/* Director Card - Compact */
+.director-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(205, 111, 99, 0.1);
+}
+
+.director-card h3 {
+  color: #455688;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+/* Director Table Container */
+.director-table-container {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  border: 2px dashed rgba(205, 111, 99, 0.2);
+  margin-top: 1rem;
+}
+
+.empty-state {
+  padding: 1rem;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+  background: linear-gradient(90deg, #CD6F63 0%, #837594 50%, #455688 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.empty-state h4 {
+  color: #455688;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.empty-state p {
+  color: #6c757d;
+  font-size: 0.9rem;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .director-dashboard-container {
+    padding: 10px;
+  }
+  
+  .director-header {
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .director-header h2 {
+    font-size: 1.3rem;
+  }
+  
+  .director-stats-grid {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 0.8rem;
+  }
+  
+  .director-stat-value {
+    font-size: 1.8rem;
+  }
+  
+  .director-stat-icon {
+    font-size: 1.5rem;
+  }
+  
+  .director-summary-cards {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+  
+  .director-summary-value {
+    font-size: 1.6rem;
+  }
+  
+  .director-card {
+    padding: 1.2rem;
+  }
+  
+  .director-notification-item {
+    flex-direction: column;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  .director-notification-icon {
+    margin-right: 0;
+    margin-bottom: 0.8rem;
+  }
+  
+  .director-filter-section {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .director-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .director-summary-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  .director-filter-section {
+    justify-content: center;
+    gap: 0.3rem;
+  }
+  
+  .director-filter-btn {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

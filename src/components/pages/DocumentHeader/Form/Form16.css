@@ -1,0 +1,92 @@
+.f16-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: white;
+}
+
+.f16-content-container {
+    width: 1200px;
+    margin-top: 15px;
+}
+
+.f16-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid black;
+    table-layout: fixed;
+}
+
+.f16-table th, .f16-table td {
+    border: 1px solid black;
+    padding: 4px;
+    text-align: center;
+    font-size: 13px;
+    height: 38px; /* Slightly increased height for 6 rows */
+}
+
+.f16-table th { font-weight: bold; }
+.f16-col-sn { width: 45px; }
+.f16-col-dir { width: 300px; }
+.f16-month-col { width: 45px; font-size: 11px; }
+
+.f16-year-input {
+    border: none;
+    border-bottom: 1px solid black;
+    width: 100px;
+    outline: none;
+    text-align: center;
+    background: transparent;
+}
+
+.f16-table td input {
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: center;
+    background: transparent;
+}
+
+.f16-row-controls {
+    margin: 12px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.f16-btn {
+    padding: 6px 14px;
+    cursor: pointer;
+    font-size: 13px;
+    border: 1px solid #999;
+    background: #fcfcfc;
+}
+
+.f16-abbreviation-box {
+    display: flex;
+    margin-top: 15px;
+    gap: 30px;
+}
+
+.f16-abb-label { font-weight: bold; font-size: 14px; }
+.f16-abb-list p { margin: 0; font-size: 13px; line-height: 1.4; }
+
+.f16-footer-section {
+    width: 1200px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.f16-footer-divider {
+    width: 100%;
+    height: 2px;
+    background-color: black;
+    margin-bottom: 8px;
+}
+
+.f16-amh-footer { font-weight: bold; font-size: 18px; }
+.f16-eng-footer { font-size: 14px; color: #444; }
+
+@media print {
+    .f16-row-controls { display: none; }
+}

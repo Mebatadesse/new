@@ -1,0 +1,139 @@
+.f15-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: white;
+}
+
+.f15-content-container {
+    width: 1200px;
+    margin-top: 15px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+
+
+/* Top Planner Section */
+.f15-top-info-box {
+    display: flex;
+    border: 2px solid black;
+    margin-bottom: 15px;
+}
+
+.f15-info-item {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.f15-info-item label {
+    font-weight: bold;
+    font-size: 14px;
+    min-width: 150px;
+}
+
+.f15-info-item input {
+    flex: 1;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+}
+
+.f15-border-right {
+    border-right: 2px solid black;
+    flex: 2;
+}
+
+/* Table Styling */
+.f15-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid black;
+    z-index: 2;
+    position: relative;
+    table-layout: fixed;
+}
+
+.f15-table th, .f15-table td {
+    border: 1px solid black;
+    padding: 5px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.f15-table th {
+    background-color: white;
+    font-weight: bold;
+}
+
+.f15-status-sub {
+    width: 60px;
+    font-size: 11px;
+}
+
+/* Column Widths */
+.f15-col-long { width: 180px; }
+.f15-col-ncr { width: 90px; }
+.f12-col-date { width: 100px; }
+.f15-col-resp { width: 120px; }
+
+.f15-table td textarea {
+    width: 100%;
+    height: 60px;
+    border: none;
+    resize: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.f15-table td input[type="text"], 
+.f15-table td input[type="date"] {
+    width: 100%;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+.f15-center-check {
+    vertical-align: middle;
+}
+
+/* Controls & Notes */
+.f15-row-controls {
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.f15-nb-note {
+    font-style: italic;
+    font-size: 14px;
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+/* Footer Section */
+.f15-footer-section {
+    width: 1200px;
+    margin-top: 5px;
+    text-align: center;
+}
+
+.f15-footer-divider {
+    width: 100%;
+    height: 1.5px;
+    background-color: black;
+    margin-bottom: 10px;
+}
+
+.f15-amh-footer { font-weight: bold; font-size: 18px; }
+.f15-eng-footer { font-size: 14px; color: #444; }
+
+@media print {
+    .f15-row-controls { display: none; }
+}

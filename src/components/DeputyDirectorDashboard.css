@@ -1,0 +1,228 @@
+/* Deputy Director Dashboard Styles */
+.deputy-dashboard-container {
+    padding: 20px;
+    background: #f5f7fa;
+    min-height: 100vh;
+  }
+  
+  .deputy-header {
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    border-left: 6px solid #1c473f;
+  }
+  
+  .deputy-header h2 {
+    color: #11312a;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  
+  .deputy-role {
+    color: #083b30;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .deputy-dept {
+    color: #5d6d7e;
+    font-size: 1rem;
+    font-style: italic;
+  }
+  
+  /* Deputy Stats Grid */
+  .deputy-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+  }
+  
+  .deputy-stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-top: 4px solid #194038;
+  }
+  
+  .deputy-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  }
+  
+  .deputy-stat-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .deputy-stat-value {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+    color: #16a085;
+  }
+  
+  .deputy-stat-label {
+    color: #5d6d7e;
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+  
+  /* Deputy Performance Section */
+  .deputy-performance-section {
+    margin-top: 3rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e9ecef;
+  }
+  
+  .deputy-performance-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  
+  .deputy-performance-card {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1.5rem;
+    border-left: 4px solid #163a33;
+  }
+  
+  /* Deputy Notifications */
+  .deputy-notifications-list {
+    margin-top: 1.5rem;
+  }
+  
+  .deputy-notification-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 1.5rem;
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    background: white;
+    transition: all 0.3s ease;
+    border-left: 4px solid #13342d;
+  }
+  
+  .deputy-notification-item:hover {
+    background: #f8f9fa;
+    border-color: #183d36;
+  }
+  
+  .deputy-notification-icon {
+    font-size: 1.8rem;
+    margin-right: 1.2rem;
+    min-width: 40px;
+  }
+  
+  .deputy-notification-content {
+    flex: 1;
+  }
+  
+  .deputy-notification-title {
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+  }
+  
+  .deputy-notification-text {
+    color: #5d6d7e;
+    margin-bottom: 0.5rem;
+    line-height: 1.5;
+  }
+  
+  /* Deputy Filter Section */
+  .deputy-filter-section {
+    margin: 1.5rem 0;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  
+  .deputy-filter-btn {
+    padding: 0.5rem 1.5rem;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  
+  .deputy-filter-btn:hover {
+    background: #e9ecef;
+  }
+  
+  .deputy-filter-btn.active {
+    background: #16a085;
+    color: white;
+    border-color: #183b34;
+  }
+  
+  /* Deputy Card */
+  .deputy-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    margin-bottom: 2rem;
+  }
+  
+  .deputy-card h3 {
+    color: #183831;
+    margin-bottom: 1rem;
+  }
+  
+  /* Deputy Table Container */
+  .deputy-table-container {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    text-align: center;
+    color: #5d6d7e;
+    margin-top: 1rem;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .deputy-header {
+      padding: 1.5rem;
+    }
+    
+    .deputy-header h2 {
+      font-size: 1.5rem;
+    }
+    
+    .deputy-stats-grid {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+    
+    .deputy-stat-value {
+      font-size: 2rem;
+    }
+    
+    .deputy-performance-cards {
+      grid-template-columns: 1fr;
+    }
+    
+    .deputy-notification-item {
+      flex-direction: column;
+    }
+    
+    .deputy-notification-icon {
+      margin-right: 0;
+      margin-bottom: 1rem;
+    }
+  }
